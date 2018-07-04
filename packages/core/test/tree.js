@@ -29,7 +29,7 @@ const PROXY_APP_ID = web3Utils.sha3(
 )
 
 contract('Tree', function(accounts) {
-  let kernel, acl, tree
+  let kernel, acl, tree, toInit
 
   before(async () => {
     // Configure contracts
@@ -81,7 +81,11 @@ contract('Tree', function(accounts) {
   })
 
   it('should deploy correctly', async () => {
-    await Tree.new()
+    toInit = await Tree.new()
+  })
+
+  it('should initialize correctly', async () => {
+    await toInit.initialize()
   })
 
   it('should allow to create PUSH role correctly', async () => {
@@ -203,6 +207,12 @@ contract('Tree', function(accounts) {
       let head = await tree.getHead('master')
 
       assert.equal(head, 'testcid', "head should equal 'testcid'")
+    })
+
+    it("should return 'undefined' if branch has no snapshot yet", async () => {
+      let head = await tree.getHead('dev')
+
+      assert.equal(head, 'undefined', "head should equal 'undefined'")
     })
 
     it('should revert if branch does not exist', async () => {

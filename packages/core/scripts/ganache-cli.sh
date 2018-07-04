@@ -15,9 +15,8 @@ testrpc_running() {
 
 start_testrpc() {
   if [ "$SOLIDITY_COVERAGE" = true ]; then
-    npx testrpc-sc -i 16 --gasLimit 0xfffffffffff --port "$testrpc_port"  > /dev/null &
+    npx testrpc-sc -i 16 -g 0xfffffffffff --port "$testrpc_port"  > /dev/null &
   else
-    echo "Running with gas limit high"
     npx ganache-cli -i 15 -l 0xfffffffffff -g 0x01 --port "$testrpc_port" > /dev/null &
   fi
 
@@ -25,11 +24,11 @@ start_testrpc() {
 }
 
 if testrpc_running; then
-  echo "Killing testrpc instance at port $testrpc_port"
+  echo "Killing ganache instance at port $testrpc_port"
   kill -9 $(lsof -i:$testrpc_port -t)
 fi
 
-echo "Starting our own testrpc instance at port $testrpc_port"
+echo "Starting our own ganache instance at port $testrpc_port"
 start_testrpc
 sleep 5
 
