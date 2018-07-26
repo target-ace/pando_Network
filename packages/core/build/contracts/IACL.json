@@ -54,526 +54,293 @@
   "source": "pragma solidity ^0.4.18;\n\n\ninterface IACL {\n    function initialize(address permissionsCreator) public;\n    function hasPermission(address who, address where, bytes32 what, bytes how) public view returns (bool);\n}\n",
   "sourcePath": "@aragon/os/contracts/acl/IACL.sol",
   "ast": {
-    "absolutePath": "@aragon/os/contracts/acl/IACL.sol",
-    "exportedSymbols": {
-      "IACL": [
-        2486
-      ]
+    "attributes": {
+      "absolutePath": "@aragon/os/contracts/acl/IACL.sol",
+      "exportedSymbols": {
+        "IACL": [
+          1789
+        ]
+      }
     },
-    "id": 2487,
-    "nodeType": "SourceUnit",
-    "nodes": [
+    "children": [
       {
-        "id": 2467,
-        "literals": [
-          "solidity",
-          "^",
-          "0.4",
-          ".18"
-        ],
-        "nodeType": "PragmaDirective",
-        "src": "0:24:3"
+        "attributes": {
+          "literals": [
+            "solidity",
+            "^",
+            "0.4",
+            ".18"
+          ]
+        },
+        "id": 1770,
+        "name": "PragmaDirective",
+        "src": "0:24:4"
       },
       {
-        "baseContracts": [],
-        "contractDependencies": [],
-        "contractKind": "interface",
-        "documentation": null,
-        "fullyImplemented": false,
-        "id": 2486,
-        "linearizedBaseContracts": [
-          2486
-        ],
-        "name": "IACL",
-        "nodeType": "ContractDefinition",
-        "nodes": [
+        "attributes": {
+          "baseContracts": [
+            null
+          ],
+          "contractDependencies": [
+            null
+          ],
+          "contractKind": "interface",
+          "documentation": null,
+          "fullyImplemented": false,
+          "linearizedBaseContracts": [
+            1789
+          ],
+          "name": "IACL",
+          "scope": 1790
+        },
+        "children": [
           {
-            "body": null,
-            "documentation": null,
-            "id": 2472,
-            "implemented": false,
-            "isConstructor": false,
-            "isDeclaredConst": false,
-            "modifiers": [],
-            "name": "initialize",
-            "nodeType": "FunctionDefinition",
-            "parameters": {
-              "id": 2470,
-              "nodeType": "ParameterList",
-              "parameters": [
-                {
-                  "constant": false,
-                  "id": 2469,
-                  "name": "permissionsCreator",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2472,
-                  "src": "68:26:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_address",
-                    "typeString": "address"
-                  },
-                  "typeName": {
-                    "id": 2468,
-                    "name": "address",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "68:7:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_address",
-                      "typeString": "address"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                }
+            "attributes": {
+              "body": null,
+              "constant": false,
+              "implemented": false,
+              "isConstructor": false,
+              "modifiers": [
+                null
               ],
-              "src": "67:28:3"
+              "name": "initialize",
+              "payable": false,
+              "scope": 1789,
+              "stateMutability": "nonpayable",
+              "superFunction": null,
+              "visibility": "public"
             },
-            "payable": false,
-            "returnParameters": {
-              "id": 2471,
-              "nodeType": "ParameterList",
-              "parameters": [],
-              "src": "102:0:3"
-            },
-            "scope": 2486,
-            "src": "48:55:3",
-            "stateMutability": "nonpayable",
-            "superFunction": null,
-            "visibility": "public"
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "permissionsCreator",
+                      "scope": 1775,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "address",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "address",
+                          "type": "address"
+                        },
+                        "id": 1771,
+                        "name": "ElementaryTypeName",
+                        "src": "68:7:4"
+                      }
+                    ],
+                    "id": 1772,
+                    "name": "VariableDeclaration",
+                    "src": "68:26:4"
+                  }
+                ],
+                "id": 1773,
+                "name": "ParameterList",
+                "src": "67:28:4"
+              },
+              {
+                "attributes": {
+                  "parameters": [
+                    null
+                  ]
+                },
+                "children": [],
+                "id": 1774,
+                "name": "ParameterList",
+                "src": "102:0:4"
+              }
+            ],
+            "id": 1775,
+            "name": "FunctionDefinition",
+            "src": "48:55:4"
           },
           {
-            "body": null,
-            "documentation": null,
-            "id": 2485,
-            "implemented": false,
-            "isConstructor": false,
-            "isDeclaredConst": true,
-            "modifiers": [],
-            "name": "hasPermission",
-            "nodeType": "FunctionDefinition",
-            "parameters": {
-              "id": 2481,
-              "nodeType": "ParameterList",
-              "parameters": [
-                {
-                  "constant": false,
-                  "id": 2474,
-                  "name": "who",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "131:11:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_address",
-                    "typeString": "address"
-                  },
-                  "typeName": {
-                    "id": 2473,
-                    "name": "address",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "131:7:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_address",
-                      "typeString": "address"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                },
-                {
-                  "constant": false,
-                  "id": 2476,
-                  "name": "where",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "144:13:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_address",
-                    "typeString": "address"
-                  },
-                  "typeName": {
-                    "id": 2475,
-                    "name": "address",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "144:7:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_address",
-                      "typeString": "address"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                },
-                {
-                  "constant": false,
-                  "id": 2478,
-                  "name": "what",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "159:12:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_bytes32",
-                    "typeString": "bytes32"
-                  },
-                  "typeName": {
-                    "id": 2477,
-                    "name": "bytes32",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "159:7:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_bytes32",
-                      "typeString": "bytes32"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                },
-                {
-                  "constant": false,
-                  "id": 2480,
-                  "name": "how",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "173:9:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_bytes_memory_ptr",
-                    "typeString": "bytes"
-                  },
-                  "typeName": {
-                    "id": 2479,
-                    "name": "bytes",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "173:5:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_bytes_storage_ptr",
-                      "typeString": "bytes"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                }
+            "attributes": {
+              "body": null,
+              "constant": true,
+              "implemented": false,
+              "isConstructor": false,
+              "modifiers": [
+                null
               ],
-              "src": "130:53:3"
+              "name": "hasPermission",
+              "payable": false,
+              "scope": 1789,
+              "stateMutability": "view",
+              "superFunction": null,
+              "visibility": "public"
             },
-            "payable": false,
-            "returnParameters": {
-              "id": 2484,
-              "nodeType": "ParameterList",
-              "parameters": [
-                {
-                  "constant": false,
-                  "id": 2483,
-                  "name": "",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "205:4:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_bool",
-                    "typeString": "bool"
+            "children": [
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "who",
+                      "scope": 1788,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "address",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "address",
+                          "type": "address"
+                        },
+                        "id": 1776,
+                        "name": "ElementaryTypeName",
+                        "src": "131:7:4"
+                      }
+                    ],
+                    "id": 1777,
+                    "name": "VariableDeclaration",
+                    "src": "131:11:4"
                   },
-                  "typeName": {
-                    "id": 2482,
-                    "name": "bool",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "205:4:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_bool",
-                      "typeString": "bool"
-                    }
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "where",
+                      "scope": 1788,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "address",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "address",
+                          "type": "address"
+                        },
+                        "id": 1778,
+                        "name": "ElementaryTypeName",
+                        "src": "144:7:4"
+                      }
+                    ],
+                    "id": 1779,
+                    "name": "VariableDeclaration",
+                    "src": "144:13:4"
                   },
-                  "value": null,
-                  "visibility": "internal"
-                }
-              ],
-              "src": "204:6:3"
-            },
-            "scope": 2486,
-            "src": "108:103:3",
-            "stateMutability": "view",
-            "superFunction": null,
-            "visibility": "public"
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "what",
+                      "scope": 1788,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "bytes32",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "bytes32",
+                          "type": "bytes32"
+                        },
+                        "id": 1780,
+                        "name": "ElementaryTypeName",
+                        "src": "159:7:4"
+                      }
+                    ],
+                    "id": 1781,
+                    "name": "VariableDeclaration",
+                    "src": "159:12:4"
+                  },
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "how",
+                      "scope": 1788,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "bytes memory",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "bytes",
+                          "type": "bytes storage pointer"
+                        },
+                        "id": 1782,
+                        "name": "ElementaryTypeName",
+                        "src": "173:5:4"
+                      }
+                    ],
+                    "id": 1783,
+                    "name": "VariableDeclaration",
+                    "src": "173:9:4"
+                  }
+                ],
+                "id": 1784,
+                "name": "ParameterList",
+                "src": "130:53:4"
+              },
+              {
+                "children": [
+                  {
+                    "attributes": {
+                      "constant": false,
+                      "name": "",
+                      "scope": 1788,
+                      "stateVariable": false,
+                      "storageLocation": "default",
+                      "type": "bool",
+                      "value": null,
+                      "visibility": "internal"
+                    },
+                    "children": [
+                      {
+                        "attributes": {
+                          "name": "bool",
+                          "type": "bool"
+                        },
+                        "id": 1785,
+                        "name": "ElementaryTypeName",
+                        "src": "205:4:4"
+                      }
+                    ],
+                    "id": 1786,
+                    "name": "VariableDeclaration",
+                    "src": "205:4:4"
+                  }
+                ],
+                "id": 1787,
+                "name": "ParameterList",
+                "src": "204:6:4"
+              }
+            ],
+            "id": 1788,
+            "name": "FunctionDefinition",
+            "src": "108:103:4"
           }
         ],
-        "scope": 2487,
-        "src": "27:186:3"
+        "id": 1789,
+        "name": "ContractDefinition",
+        "src": "27:186:4"
       }
     ],
-    "src": "0:214:3"
-  },
-  "legacyAST": {
-    "absolutePath": "@aragon/os/contracts/acl/IACL.sol",
-    "exportedSymbols": {
-      "IACL": [
-        2486
-      ]
-    },
-    "id": 2487,
-    "nodeType": "SourceUnit",
-    "nodes": [
-      {
-        "id": 2467,
-        "literals": [
-          "solidity",
-          "^",
-          "0.4",
-          ".18"
-        ],
-        "nodeType": "PragmaDirective",
-        "src": "0:24:3"
-      },
-      {
-        "baseContracts": [],
-        "contractDependencies": [],
-        "contractKind": "interface",
-        "documentation": null,
-        "fullyImplemented": false,
-        "id": 2486,
-        "linearizedBaseContracts": [
-          2486
-        ],
-        "name": "IACL",
-        "nodeType": "ContractDefinition",
-        "nodes": [
-          {
-            "body": null,
-            "documentation": null,
-            "id": 2472,
-            "implemented": false,
-            "isConstructor": false,
-            "isDeclaredConst": false,
-            "modifiers": [],
-            "name": "initialize",
-            "nodeType": "FunctionDefinition",
-            "parameters": {
-              "id": 2470,
-              "nodeType": "ParameterList",
-              "parameters": [
-                {
-                  "constant": false,
-                  "id": 2469,
-                  "name": "permissionsCreator",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2472,
-                  "src": "68:26:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_address",
-                    "typeString": "address"
-                  },
-                  "typeName": {
-                    "id": 2468,
-                    "name": "address",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "68:7:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_address",
-                      "typeString": "address"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                }
-              ],
-              "src": "67:28:3"
-            },
-            "payable": false,
-            "returnParameters": {
-              "id": 2471,
-              "nodeType": "ParameterList",
-              "parameters": [],
-              "src": "102:0:3"
-            },
-            "scope": 2486,
-            "src": "48:55:3",
-            "stateMutability": "nonpayable",
-            "superFunction": null,
-            "visibility": "public"
-          },
-          {
-            "body": null,
-            "documentation": null,
-            "id": 2485,
-            "implemented": false,
-            "isConstructor": false,
-            "isDeclaredConst": true,
-            "modifiers": [],
-            "name": "hasPermission",
-            "nodeType": "FunctionDefinition",
-            "parameters": {
-              "id": 2481,
-              "nodeType": "ParameterList",
-              "parameters": [
-                {
-                  "constant": false,
-                  "id": 2474,
-                  "name": "who",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "131:11:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_address",
-                    "typeString": "address"
-                  },
-                  "typeName": {
-                    "id": 2473,
-                    "name": "address",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "131:7:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_address",
-                      "typeString": "address"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                },
-                {
-                  "constant": false,
-                  "id": 2476,
-                  "name": "where",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "144:13:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_address",
-                    "typeString": "address"
-                  },
-                  "typeName": {
-                    "id": 2475,
-                    "name": "address",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "144:7:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_address",
-                      "typeString": "address"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                },
-                {
-                  "constant": false,
-                  "id": 2478,
-                  "name": "what",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "159:12:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_bytes32",
-                    "typeString": "bytes32"
-                  },
-                  "typeName": {
-                    "id": 2477,
-                    "name": "bytes32",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "159:7:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_bytes32",
-                      "typeString": "bytes32"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                },
-                {
-                  "constant": false,
-                  "id": 2480,
-                  "name": "how",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "173:9:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_bytes_memory_ptr",
-                    "typeString": "bytes"
-                  },
-                  "typeName": {
-                    "id": 2479,
-                    "name": "bytes",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "173:5:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_bytes_storage_ptr",
-                      "typeString": "bytes"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                }
-              ],
-              "src": "130:53:3"
-            },
-            "payable": false,
-            "returnParameters": {
-              "id": 2484,
-              "nodeType": "ParameterList",
-              "parameters": [
-                {
-                  "constant": false,
-                  "id": 2483,
-                  "name": "",
-                  "nodeType": "VariableDeclaration",
-                  "scope": 2485,
-                  "src": "205:4:3",
-                  "stateVariable": false,
-                  "storageLocation": "default",
-                  "typeDescriptions": {
-                    "typeIdentifier": "t_bool",
-                    "typeString": "bool"
-                  },
-                  "typeName": {
-                    "id": 2482,
-                    "name": "bool",
-                    "nodeType": "ElementaryTypeName",
-                    "src": "205:4:3",
-                    "typeDescriptions": {
-                      "typeIdentifier": "t_bool",
-                      "typeString": "bool"
-                    }
-                  },
-                  "value": null,
-                  "visibility": "internal"
-                }
-              ],
-              "src": "204:6:3"
-            },
-            "scope": 2486,
-            "src": "108:103:3",
-            "stateMutability": "view",
-            "superFunction": null,
-            "visibility": "public"
-          }
-        ],
-        "scope": 2487,
-        "src": "27:186:3"
-      }
-    ],
-    "src": "0:214:3"
+    "id": 1790,
+    "name": "SourceUnit",
+    "src": "0:214:4"
   },
   "compiler": {
     "name": "solc",
-    "version": "0.4.24+commit.e67f0147.Emscripten.clang"
+    "version": "0.4.18+commit.9cf6e910.Emscripten.clang"
   },
   "networks": {},
-  "schemaVersion": "2.0.1",
-  "updatedAt": "2018-07-04T17:19:32.749Z"
+  "schemaVersion": "1.0.1",
+  "updatedAt": "2018-07-26T09:18:09.342Z"
 }
