@@ -1,6 +1,9 @@
-pragma solidity 0.4.18;
+pragma solidity ^0.4.18;
 
 import "../../../contracts/ShareVoting.sol";
+import "@aragon/apps-token-manager/contracts/TokenManager.sol";
+import "@aragon/os/contracts/lib/minime/MiniMeToken.sol";
+
 
 
 contract VotingMock is ShareVoting {
