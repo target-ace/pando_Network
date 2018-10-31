@@ -52,7 +52,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 var fs_extra_1 = __importDefault(require("fs-extra"));
 var ipfs_1 = __importDefault(require("ipfs"));
 var path_1 = __importDefault(require("path"));
-var fibers_1 = __importDefault(require("./fibers"));
+var factory_1 = __importDefault(require("./fiber/factory"));
 // import Index from '@pando/index'
 var Repository = /** @class */ (function () {
     // public index: Index
@@ -75,7 +75,7 @@ var Repository = /** @class */ (function () {
             }
         }
         this.node = node;
-        this.fibers = new fibers_1.default(this);
+        this.fibers = new factory_1.default(this);
     }
     Repository.create = function (path) {
         if (path === void 0) { path = '.'; }
@@ -111,6 +111,7 @@ var Repository = /** @class */ (function () {
         current: '.pando/current',
         config: '.pando/config',
         branches: '.pando/branches',
+        fibers: '.pando/fibers',
         remotes: '.pando/remotes'
     };
     return Repository;
