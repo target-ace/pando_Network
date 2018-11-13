@@ -8,6 +8,12 @@ const builder = () => {
 
 const handler = async argv => {
   try {
+      const repository = await Repository.load()
+
+      await repository.fibers.create(argv.name)
+
+
+      display.success('Fiber ' + argv.name + ' created')
   } catch (err) {
     display.error(err.message)
   }
