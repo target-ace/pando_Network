@@ -70,8 +70,7 @@ contract PandoApp is AragonApp {
                 _individuation.blockstamp,
                 _individuation.tree,
                 _individuation.message,
-                _individuation.metadata,
-                _individuation.parents)
+                _individuation.metadata)
             );
     }
 }
