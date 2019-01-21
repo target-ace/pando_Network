@@ -46,16 +46,16 @@ var builder = function () {
     return yargs_1.default
         .option('organization', {
         description: 'The organization the organism lives in',
-        required: true
+        required: true,
     })
         .option('organism', {
         description: 'The organism to push the individuation to',
-        required: true
+        required: true,
     })
         .option('message', {
         alias: 'm',
         description: 'A message describing the individuation',
-        required: false
+        required: false,
     })
         .strict(false)
         .help()
@@ -75,7 +75,8 @@ var handler = function (argv) { return __awaiter(_this, void 0, void 0, function
                 return [4 /*yield*/, pando.plants.load()];
             case 3:
                 plant_1 = _a.sent();
-                tasks = new listr_1.default([{
+                tasks = new listr_1.default([
+                    {
                         title: "Pushing individuation to '" + argv.organization + ":" + argv.organism + "'",
                         task: function (ctx, task) { return __awaiter(_this, void 0, void 0, function () {
                             return __generator(this, function (_a) {
@@ -87,8 +88,9 @@ var handler = function (argv) { return __awaiter(_this, void 0, void 0, function
                                         return [2 /*return*/];
                                 }
                             });
-                        }); }
-                    }]);
+                        }); },
+                    },
+                ]);
                 return [4 /*yield*/, tasks.run()];
             case 4:
                 _a.sent();
@@ -106,9 +108,10 @@ var handler = function (argv) { return __awaiter(_this, void 0, void 0, function
 /* tslint:disable:object-literal-sort-keys */
 exports.individuate = {
     command: 'individuate',
+    alias: 'indiv',
     desc: 'Individuate organism',
     builder: builder,
-    handler: handler
+    handler: handler,
 };
 /* tslint:enable:object-literal-sort-keys */
 //# sourceMappingURL=index.js.map

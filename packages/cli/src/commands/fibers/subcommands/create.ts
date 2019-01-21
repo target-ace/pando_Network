@@ -19,7 +19,6 @@ const handler = async argv => {
     pando = await Pando.create(argv.configuration)
     const plant = await pando.plants.load()
     await plant.fibers.create(argv.name)
-
     spinner.succeed(chalk.dim(`Fiber '${argv.name}' created`))
   } catch (err) {
     spinner.fail(chalk.dim(err.message))
