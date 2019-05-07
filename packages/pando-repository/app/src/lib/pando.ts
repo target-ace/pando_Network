@@ -21,7 +21,7 @@ export interface ILinkedDataCommit {
   author: IAuthorOrCommitter
   committer: IAuthorOrCommitter
   message: string
-  parents: ITree[] | null
+  parents: ILinkedDataCommit[] | null
   tree: ITree
 }
 
@@ -131,13 +131,13 @@ export default class Commit {
   author: IAuthorOrCommitter
   committer: IAuthorOrCommitter
   message: string
-  parents: ITree[] | string[]
+  parents: ILinkedDataCommit[]
   tree: ITree | IModifiedTree | {}
 
   constructor(commit: ILinkedDataCommit) {
     if (commit.tree.hasOwnProperty('/')) {
       const _cid = new CID(commit.tree['/'])
-      let _parents : string[] = commit.parents ? 
+      let _parents : ILinkedDataCommit[] = commit.parents ? 
         commit.parents.map(parent => (new CID(Object.values(parent)[0]).toBaseEncodedString)) : []
         this.cid = _cid
         this.sha = cidToSha(commit.tree['/']).toString('hex')
